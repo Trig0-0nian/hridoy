@@ -1,0 +1,9 @@
+{
+  "recordings": 40,
+  "max_abs_score_diff": 1.1306373770558764e-07,
+  "mean_abs_score_diff": 2.813603903434152e-08,
+  "max_abs_quality_diff": 1.5543122344752192e-15,
+  "threshold_flips": 0,
+  "demo_sites_checked": 24,
+  "demo_max_abs_score_diff_vs_stored": 4.6499920925660576e-05
+}
